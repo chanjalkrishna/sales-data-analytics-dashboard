@@ -8,6 +8,17 @@ The Sales Data Analytics Dashboard analyses a sample dataset containing 500 sale
 
 The dashboard provides interactive filters, key performance indicators (KPIs), visualisations and automatic business insights to help understand sales performance.
 
+## 📸 Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard_overview.jpeg)
+
+### 2. Sales Performance Analysis
+![Sales Charts](screenshots/sales_chart.jpeg)
+
+### 3. Business Insights
+![Business Insights](screenshots/business_insights.jpeg)
+
 ## 🎯 Project Objectives
 
 - Analyse overall sales performance.
