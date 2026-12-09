@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Product,Category,City,Region,Unit_Price,Quantity,Discount,Sales,Payment_Mode,Customer_Type
+ORD1449,2025-01-01,Laptop,Electronics,Lucknow,North,43160,5,5,205010.0,Debit Card,Returning
+ORD1496,2025-01-01,Smartphone,Electronics,Pune,West,21960,2,5,41724.0,Net Banking,New
+ORD1050,2025-01-02,Mouse,Accessories,Thiruvananthapuram,South,620,1,10,558.0,UPI,New
+ORD1413,2025-01-02,Mouse,Accessories,Bengaluru,South,630,3,10,1701.0,Cash,Returning
+ORD1122,2025-01-02,Tablet,Electronics,Thiruvananthapuram,South,17530,2,10,31554.0,UPI,New
+ORD1239,2025-01-02,Laptop,Electronics,Chennai,South,44010,2,15,74817.0,Cash,Returning
+ORD1263,2025-01-04,Keyboard,Accessories,Pune,West,1540,5,20,6160.0,Debit Card,New
+ORD1032,2025-01-04,USB Drive,Accessories,Kozhikode,South,720,1,15,612.0,UPI,Returning
+ORD1307,2025-01-04,Monitor,Electronics,Bengaluru,South,11560,2,10,20808.0,Cash,New
+ORD1182,2025-01-05,Webcam,Accessories,Bhubaneswar,East,3280,2,5,6232.0,Credit Card,Returning
+ORD1124,2025-01-07,Headphones,Accessories,Bengaluru,South,2570,1,15,2184.5,Credit Card,Returning
+ORD1094,2025-01-07,Monitor,Electronics,Mumbai,West,12250,6,5,69825.0,Debit Card,Returning
+ORD1152,2025-01-07,Webcam,Accessories,Ahmedabad,West,3300,3,10,8910.0,Cash,New
+ORD1029,2025-01-08,Mouse,Accessories,Ahmedabad,West,610,2,10,1098.0,UPI,Returning
+ORD1283,2025-01-09,Keyboard,Accessories,Mumbai,West,1520,4,10,5472.0,Debit Card,Returning
+ORD1244,2025-01-09,Smartphone,Electronics,Pune,West,21650,4,0,86600.0,Debit Card,Returning
+ORD1090,2025-01-11,Smartphone,Electronics,Thiruvananthapuram,South,23030,1,5,21878.5,Credit Card,New
+ORD1444,2025-01-11,Mouse,Accessories,Pune,West,600,2,10,1080.0,Credit Card,New
+ORD1036,2025-01-12,Mouse,Accessories,Lucknow,North,620,2,0,1240.0,UPI,Returning
+ORD1369,2025-01-12,Monitor,Electronics,Hyderabad,South,12080,2,0,24160.0,Net Banking,Returning
+ORD1183,2025-01-13,Smartphone,Electronics,Jaipur,North,22940,2,5,43586.0,Cash,Returning
+ORD1409,2025-01-14,Mouse,Accessories,Kochi,South,590,2,5,1121.0,Net Banking,Returning
+ORD1371,2025-01-16,Desk,Furniture,Bhubaneswar,East,12470,3,0,37410.0,Net Banking,Returning
+ORD1306,2025-01-17,Headphones,Accessories,Jaipur,North,2470,1,0,2470.0,Credit Card,Returning
+ORD1281,2025-01-18,Laptop,Electronics,Lucknow,North,47190,3,5,134491.5,UPI,Returning
+ORD1026,2025-01-18,Mouse,Accessories,Kochi,South,630,5,0,3150.0,Debit Card,New
+ORD1018,2025-01-18,Laptop,Electronics,Pune,West,45590,2,5,86621.0,Credit Card,New
+ORD1142,2025-01-19,Headphones,Accessories,Chennai,South,2480,2,15,4216.0,Net Banking,New
+ORD1153,2025-01-19,Mouse,Accessories,Pune,West,580,1,5,551.0,Net Banking,Returning
+ORD1476,2025-01-19,Keyboard,Accessories,Chennai,South,1480,3,5,4218.0,Cash,New
+ORD1483,2025-01-20,Smartphone,Electronics,Chennai,South,23070,2,10,41526.0,UPI,Returning
+ORD1479,2025-01-21,Tablet,Electronics,Bengaluru,South,17740,2,0,35480.0,Credit Card,New
+ORD1301,2025-01-21,Printer,Electronics,Lucknow,North,9840,1,0,9840.0,Debit Card,Returning
+ORD1115,2025-01-22,Mouse,Accessories,Kozhikode,South,620,3,0,1860.0,Debit Card,Returning
+ORD1389,2025-01-23,Mouse,Accessories,Bhubaneswar,East,580,1,5,551.0,Cash,New
+ORD1269,2025-01-25,Mouse,Accessories,Hyderabad,South,600,3,0,1800.0,Net Banking,Returning
+ORD1453,2025-01-27,Office Chair,Furniture,Kochi,South,8680,6,10,46872.0,Cash,New
+ORD1334,2025-01-27,Webcam,Accessories,Kolkata,East,3050,2,10,5490.0,Credit Card,Returning
+ORD1411,2025-01-28,Office Chair,Furniture,Kochi,South,8270,2,0,16540.0,UPI,New
+ORD1071,2025-01-29,Mouse,Accessories,Jaipur,North,600,3,0,1800.0,Credit Card,Returning
+ORD1088,2025-01-29,Headphones,Accessories,Hyderabad,South,2390,1,15,2031.5,Cash,New
+ORD1351,2025-01-30,Tablet,Electronics,Kochi,South,18350,2,15,31195.0,Cash,Returning
+ORD1221,2025-02-02,Keyboard,Accessories,Jaipur,North,1530,1,5,1453.5,Credit Card,Returning
+ORD1431,2025-02-02,USB Drive,Accessories,Pune,West,690,2,0,1380.0,Cash,New
+ORD1043,2025-02-02,Office Chair,Furniture,Mumbai,West,8460,3,5,24111.0,UPI,Returning
+ORD1031,2025-02-02,Desk,Furniture,Pune,West,11950,1,5,11352.5,Credit Card,Returning
+ORD1309,2025-02-02,Keyboard,Accessories,Mumbai,West,1430,6,10,7722.0,UPI,Returning
+ORD1133,2025-02-03,Smartphone,Electronics,Kolkata,East,22400,4,0,89600.0,Net Banking,Returning
+ORD1190,2025-02-04,Keyboard,Accessories,Kochi,South,1500,4,10,5400.0,Net Banking,Returning
+ORD1342,2025-02-05,USB Drive,Accessories,Thiruvananthapuram,South,720,2,5,1368.0,UPI,New
+ORD1288,2025-02-06,Monitor,Electronics,Bengaluru,South,11770,2,0,23540.0,Cash,New
+ORD1238,2025-02-06,Printer,Electronics,Thiruvananthapuram,South,9270,6,5,52839.0,Cash,Returning
+ORD1380,2025-02-06,Desk,Furniture,Ahmedabad,West,11680,4,0,46720.0,Net Banking,Returning
+ORD1355,2025-02-08,Headphones,Accessories,Bengaluru,South,2450,1,15,2082.5,Debit Card,Returning
+ORD1230,2025-02-08,Mouse,Accessories,Chennai,South,590,2,5,1121.0,Debit Card,New
+ORD1327,2025-02-08,Printer,Electronics,Jaipur,North,9590,2,5,18221.0,Net Banking,Returning
+ORD1367,2025-02-10,Printer,Electronics,Chennai,South,9660,3,15,24633.0,UPI,Returning
+ORD1316,2025-02-10,Monitor,Electronics,Chennai,South,12520,1,0,12520.0,Credit Card,New
+ORD1038,2025-02-10,Headphones,Accessories,Kochi,South,2580,2,0,5160.0,Cash,Returning
+ORD1079,2025-02-11,Smartphone,Electronics,Mumbai,West,21530,4,5,81814.0,Net Banking,New
+ORD1446,2025-02-13,Office Chair,Furniture,Kochi,South,8150,3,10,22005.0,Debit Card,Returning
+ORD1119,2025-02-14,Headphones,Accessories,Lucknow,North,2510,1,10,2259.0,UPI,Returning
+ORD1376,2025-02-14,Mouse,Accessories,Hyderabad,South,600,1,15,510.0,Credit Card,Returning
+ORD1428,2025-02-15,Webcam,Accessories,Bhubaneswar,East,3260,1,0,3260.0,Cash,Returning
+ORD1110,2025-02-15,Webcam,Accessories,Kochi,South,3250,4,10,11700.0,Debit Card,Returning
+ORD1105,2025-02-15,Printer,Electronics,Chennai,South,9190,3,15,23434.5,Net Banking,New
+ORD1305,2025-02-16,Webcam,Accessories,Delhi,North,3210,1,5,3049.5,Debit Card,New
+ORD1130,2025-02-16,Smartphone,Electronics,Jaipur,North,21780,1,0,21780.0,Cash,Returning
+ORD1276,2025-02-17,Monitor,Electronics,Jaipur,North,12040,1,0,12040.0,UPI,New
+ORD1145,2025-02-18,Headphones,Accessories,Chennai,South,2580,4,0,10320.0,Net Banking,New
+ORD1426,2025-02-18,Printer,Electronics,Kolkata,East,9460,3,0,28380.0,UPI,New
+ORD1395,2025-02-18,Laptop,Electronics,Bengaluru,South,46140,1,5,43833.0,Net Banking,Returning
+ORD1319,2025-02-19,Keyboard,Accessories,Pune,West,1510,3,5,4303.5,Cash,Returning
+ORD1028,2025-02-20,Laptop,Electronics,Bengaluru,South,43540,4,5,165452.0,Net Banking,Returning
+ORD1336,2025-02-20,Tablet,Electronics,Hyderabad,South,18260,2,5,34694.0,Cash,Returning
+ORD1463,2025-02-22,USB Drive,Accessories,Kochi,South,680,1,0,680.0,Credit Card,Returning
+ORD1112,2025-02-22,Mouse,Accessories,Bengaluru,South,630,3,5,1795.5,Credit Card,Returning
+ORD1107,2025-02-23,Headphones,Accessories,Bengaluru,South,2500,6,5,14250.0,Cash,New
+ORD1435,2025-02-23,Laptop,Electronics,Chennai,South,45080,5,5,214130.0,Net Banking,New
+ORD1198,2025-02-24,Webcam,Accessories,Hyderabad,South,3310,1,5,3144.5,Credit Card,New
+ORD1177,2025-02-24,Headphones,Accessories,Chennai,South,2550,1,15,2167.5,UPI,Returning
+ORD1024,2025-02-24,Webcam,Accessories,Kolkata,East,3290,1,0,3290.0,Net Banking,Returning
+ORD1075,2025-02-24,Laptop,Electronics,Pune,West,47090,5,15,200132.5,Cash,Returning
+ORD1470,2025-02-25,Smartphone,Electronics,Kochi,South,22460,1,10,20214.0,Cash,Returning
+ORD1037,2025-02-26,Mouse,Accessories,Bhubaneswar,East,580,4,0,2320.0,UPI,Returning
+ORD1447,2025-02-27,USB Drive,Accessories,Hyderabad,South,670,1,10,603.0,Credit Card,Returning
+ORD1155,2025-02-27,Mouse,Accessories,Chennai,South,610,3,5,1738.5,Net Banking,Returning
+ORD1408,2025-02-28,Webcam,Accessories,Bhubaneswar,East,3300,2,10,5940.0,Credit Card,Returning
+ORD1354,2025-02-28,Smartphone,Electronics,Bhubaneswar,East,22590,2,15,38403.0,UPI,Returning
+ORD1195,2025-02-28,Mouse,Accessories,Ahmedabad,West,620,6,10,3348.0,Cash,New
+ORD1056,2025-03-01,Printer,Electronics,Hyderabad,South,9910,4,0,39640.0,Net Banking,New
+ORD1436,2025-03-01,Mouse,Accessories,Thiruvananthapuram,South,620,1,10,558.0,UPI,Returning
+ORD1278,2025-03-01,Smartphone,Electronics,Lucknow,North,21750,2,5,41325.0,UPI,Returning
+ORD1137,2025-03-02,USB Drive,Accessories,Lucknow,North,690,3,15,1759.5,Cash,New
+ORD1096,2025-03-02,Tablet,Electronics,Thiruvananthapuram,South,17900,3,15,45645.0,UPI,Returning
+ORD1350,2025-03-02,Mouse,Accessories,Delhi,North,620,2,15,1054.0,Cash,Returning
+ORD1441,2025-03-02,Webcam,Accessories,Lucknow,North,3130,2,0,6260.0,Net Banking,New
+ORD1116,2025-03-05,Webcam,Accessories,Pune,West,3100,1,0,3100.0,UPI,Returning
+ORD1383,2025-03-06,Printer,Electronics,Chennai,South,9510,2,15,16167.0,Credit Card,Returning
+ORD1202,2025-03-07,USB Drive,Accessories,Pune,West,700,2,0,1400.0,UPI,Returning
+ORD1386,2025-03-07,USB Drive,Accessories,Bengaluru,South,680,1,5,646.0,Credit Card,New
+ORD1139,2025-03-08,Printer,Electronics,Lucknow,North,9790,2,0,19580.0,UPI,Returning
+ORD1429,2025-03-08,Laptop,Electronics,Bengaluru,South,45400,3,5,129390.0,Credit Card,Returning
+ORD1391,2025-03-09,Tablet,Electronics,Chennai,South,18670,3,10,50409.0,Debit Card,Returning
+ORD1298,2025-03-09,Printer,Electronics,Jaipur,North,9560,1,0,9560.0,Net Banking,New
+ORD1163,2025-03-09,Keyboard,Accessories,Kolkata,East,1570,2,0,3140.0,Credit Card,New
+ORD1460,2025-03-10,Tablet,Electronics,Ahmedabad,West,17430,2,10,31374.0,Credit Card,Returning
+ORD1034,2025-03-10,Monitor,Electronics,Chennai,South,11570,4,15,39338.0,Cash,New
+ORD1023,2025-03-11,USB Drive,Accessories,Bhubaneswar,East,670,1,5,636.5,Debit Card,Returning
+ORD1151,2025-03-11,Printer,Electronics,Mumbai,West,9720,5,5,46170.0,UPI,Returning
+ORD1270,2025-03-13,Laptop,Electronics,Kochi,South,46680,2,5,88692.0,UPI,Returning
+ORD1204,2025-03-14,Mouse,Accessories,Lucknow,North,580,1,10,522.0,Cash,Returning
+ORD1287,2025-03-14,Laptop,Electronics,Bhubaneswar,East,43650,3,0,130950.0,UPI,Returning
+ORD1296,2025-03-15,Webcam,Accessories,Ahmedabad,West,3200,2,10,5760.0,Credit Card,New
+ORD1240,2025-03-16,Mouse,Accessories,Kochi,South,580,6,5,3306.0,Credit Card,New
+ORD1372,2025-03-17,Keyboard,Accessories,Chennai,South,1490,2,5,2831.0,Debit Card,Returning
+ORD1440,2025-03-17,Tablet,Electronics,Hyderabad,South,18380,3,10,49626.0,Debit Card,Returning
+ORD1245,2025-03-18,Tablet,Electronics,Bhubaneswar,East,17530,1,10,15777.0,Credit Card,Returning
+ORD1489,2025-03-18,Smartphone,Electronics,Thiruvananthapuram,South,21110,2,0,42220.0,Debit Card,Returning
+ORD1488,2025-03-19,Keyboard,Accessories,Kochi,South,1530,2,10,2754.0,UPI,Returning
+ORD1210,2025-03-19,Smartphone,Electronics,Hyderabad,South,21810,2,0,43620.0,UPI,Returning
+ORD1082,2025-03-20,Headphones,Accessories,Hyderabad,South,2430,2,0,4860.0,UPI,New
+ORD1339,2025-03-23,Laptop,Electronics,Lucknow,North,44410,2,10,79938.0,Credit Card,New
+ORD1012,2025-03-25,USB Drive,Accessories,Kolkata,East,670,3,0,2010.0,Cash,New
+ORD1003,2025-03-25,Webcam,Accessories,Ahmedabad,West,3250,2,10,5850.0,UPI,Returning
+ORD1045,2025-03-26,Webcam,Accessories,Jaipur,North,3280,1,10,2952.0,Net Banking,Returning
+ORD1156,2025-03-26,Office Chair,Furniture,Delhi,North,8690,5,15,36932.5,UPI,Returning
+ORD1317,2025-03-27,Monitor,Electronics,Jaipur,North,11520,3,15,29376.0,Cash,New
+ORD1377,2025-03-27,USB Drive,Accessories,Hyderabad,South,730,4,15,2482.0,UPI,Returning
+ORD1109,2025-03-28,Mouse,Accessories,Hyderabad,South,600,6,15,3060.0,Credit Card,New
+ORD1209,2025-03-30,Mouse,Accessories,Bengaluru,South,610,2,0,1220.0,UPI,New
+ORD1042,2025-03-30,Webcam,Accessories,Kolkata,East,3170,4,20,10144.0,UPI,New
+ORD1006,2025-03-30,USB Drive,Accessories,Bhubaneswar,East,710,2,5,1349.0,Net Banking,Returning
+ORD1286,2025-03-30,Headphones,Accessories,Kochi,South,2430,3,0,7290.0,UPI,Returning
+ORD1392,2025-03-31,Mouse,Accessories,Ahmedabad,West,630,3,0,1890.0,Net Banking,New
+ORD1311,2025-03-31,Headphones,Accessories,Ahmedabad,West,2440,6,0,14640.0,Debit Card,Returning
+ORD1406,2025-03-31,Webcam,Accessories,Kozhikode,South,3350,5,10,15075.0,Net Banking,Returning
+ORD1063,2025-04-01,Smartphone,Electronics,Kozhikode,South,21690,2,5,41211.0,Debit Card,Returning
+ORD1404,2025-04-01,Mouse,Accessories,Chennai,South,600,1,0,600.0,Net Banking,Returning
+ORD1015,2025-04-01,Headphones,Accessories,Ahmedabad,West,2460,2,20,3936.0,Debit Card,Returning
+ORD1442,2025-04-03,Mouse,Accessories,Ahmedabad,West,570,1,5,541.5,Net Banking,New
+ORD1160,2025-04-03,Desk,Furniture,Chennai,South,12130,1,10,10917.0,Credit Card,Returning
+ORD1062,2025-04-03,Headphones,Accessories,Jaipur,North,2420,1,0,2420.0,Debit Card,Returning
+ORD1318,2025-04-03,Office Chair,Furniture,Delhi,North,8610,3,10,23247.0,Net Banking,Returning
+ORD1352,2025-04-03,Mouse,Accessories,Mumbai,West,620,1,0,620.0,UPI,New
+ORD1304,2025-04-05,Smartphone,Electronics,Bhubaneswar,East,22410,3,0,67230.0,Debit Card,Returning
+ORD1002,2025-04-06,Headphones,Accessories,Lucknow,North,2610,2,5,4959.0,UPI,Returning
+ORD1121,2025-04-07,Smartphone,Electronics,Kochi,South,21430,4,5,81434.0,UPI,Returning
+ORD1201,2025-04-07,Printer,Electronics,Bhubaneswar,East,9050,2,15,15385.0,UPI,Returning
+ORD1382,2025-04-07,USB Drive,Accessories,Bengaluru,South,700,1,20,560.0,UPI,New
+ORD1173,2025-04-08,Keyboard,Accessories,Mumbai,West,1500,2,10,2700.0,Debit Card,New
+ORD1140,2025-04-10,Laptop,Electronics,Ahmedabad,West,43600,1,0,43600.0,Credit Card,Returning
+ORD1294,2025-04-12,Mouse,Accessories,Kochi,South,570,5,0,2850.0,Net Banking,Returning
+ORD1051,2025-04-13,Mouse,Accessories,Ahmedabad,West,600,4,5,2280.0,Cash,New
+ORD1499,2025-04-13,Monitor,Electronics,Pune,West,12500,2,0,25000.0,UPI,Returning
+ORD1500,2025-04-13,Smartphone,Electronics,Kolkata,East,22660,1,15,19261.0,UPI,Returning
+ORD1417,2025-04-14,Mouse,Accessories,Delhi,North,580,1,0,580.0,Cash,New
+ORD1493,2025-04-15,Office Chair,Furniture,Kochi,South,8710,1,5,8274.5,Net Banking,New
+ORD1061,2025-04-17,Office Chair,Furniture,Lucknow,North,8400,6,5,47880.0,Net Banking,New
+ORD1146,2025-04-18,Keyboard,Accessories,Pune,West,1570,1,5,1491.5,Credit Card,New
+ORD1320,2025-04-18,USB Drive,Accessories,Mumbai,West,710,2,5,1349.0,Net Banking,Returning
+ORD1362,2025-04-19,Mouse,Accessories,Kochi,South,600,2,5,1140.0,Cash,New
+ORD1081,2025-04-19,Office Chair,Furniture,Bhubaneswar,East,8400,3,10,22680.0,UPI,Returning
+ORD1407,2025-04-19,Keyboard,Accessories,Chennai,South,1550,1,10,1395.0,UPI,Returning
+ORD1323,2025-04-21,Monitor,Electronics,Ahmedabad,West,12190,2,10,21942.0,UPI,Returning
+ORD1101,2025-04-21,Webcam,Accessories,Pune,West,3240,3,15,8262.0,Net Banking,New
+ORD1338,2025-04-22,Desk,Furniture,Chennai,South,12060,1,0,12060.0,Cash,New
+ORD1279,2025-04-23,Webcam,Accessories,Kochi,South,3160,3,10,8532.0,Credit Card,Returning
+ORD1321,2025-04-25,USB Drive,Accessories,Thiruvananthapuram,South,680,6,0,4080.0,Net Banking,Returning
+ORD1104,2025-04-26,USB Drive,Accessories,Kozhikode,South,710,3,5,2023.5,UPI,New
+ORD1086,2025-04-26,Mouse,Accessories,Kolkata,East,630,6,0,3780.0,UPI,Returning
+ORD1076,2025-04-27,Keyboard,Accessories,Kozhikode,South,1480,4,0,5920.0,UPI,Returning
+ORD1027,2025-04-27,Headphones,Accessories,Thiruvananthapuram,South,2440,3,15,6222.0,Credit Card,New
+ORD1256,2025-04-27,Desk,Furniture,Thiruvananthapuram,South,11510,3,10,31077.0,UPI,New
+ORD1004,2025-04-28,Office Chair,Furniture,Bhubaneswar,East,8230,1,10,7407.0,Debit Card,Returning
+ORD1450,2025-04-28,Tablet,Electronics,Thiruvananthapuram,South,17950,3,10,48465.0,Credit Card,New
+ORD1415,2025-04-30,Laptop,Electronics,Delhi,North,44620,1,0,44620.0,Cash,Returning
+ORD1014,2025-05-01,Printer,Electronics,Chennai,South,9930,3,10,26811.0,Credit Card,New
+ORD1405,2025-05-02,USB Drive,Accessories,Kozhikode,South,730,2,0,1460.0,Net Banking,New
+ORD1277,2025-05-02,Keyboard,Accessories,Jaipur,North,1460,1,5,1387.0,UPI,New
+ORD1011,2025-05-02,Monitor,Electronics,Bengaluru,South,11640,1,10,10476.0,Cash,New
+ORD1400,2025-05-04,Headphones,Accessories,Chennai,South,2460,2,10,4428.0,Cash,Returning
+ORD1271,2025-05-04,Laptop,Electronics,Mumbai,West,43260,1,15,36771.0,Net Banking,New
+ORD1282,2025-05-04,Mouse,Accessories,Lucknow,North,620,1,5,589.0,UPI,Returning
+ORD1474,2025-05-05,Mouse,Accessories,Kozhikode,South,600,5,15,2550.0,UPI,New
+ORD1478,2025-05-05,Tablet,Electronics,Mumbai,West,18650,3,0,55950.0,Net Banking,New
+ORD1211,2025-05-06,Office Chair,Furniture,Delhi,North,8250,5,15,35062.5,Debit Card,Returning
+ORD1147,2025-05-06,Monitor,Electronics,Ahmedabad,West,11880,4,0,47520.0,UPI,Returning
+ORD1293,2025-05-06,USB Drive,Accessories,Pune,West,690,1,0,690.0,UPI,Returning
+ORD1092,2025-05-07,Office Chair,Furniture,Pune,West,8900,4,15,30260.0,Cash,Returning
+ORD1257,2025-05-08,Printer,Electronics,Bengaluru,South,9780,3,10,26406.0,Debit Card,New
+ORD1331,2025-05-10,Desk,Furniture,Pune,West,12330,2,15,20961.0,Debit Card,Returning
+ORD1185,2025-05-11,Printer,Electronics,Mumbai,West,9490,5,5,45077.5,Cash,Returning
+ORD1425,2025-05-12,Tablet,Electronics,Bengaluru,South,18120,5,10,81540.0,Cash,Returning
+ORD1072,2025-05-12,Headphones,Accessories,Kozhikode,South,2490,2,0,4980.0,Net Banking,Returning
+ORD1199,2025-05-12,Mouse,Accessories,Kolkata,East,600,3,0,1800.0,Cash,New
+ORD1427,2025-05-12,Keyboard,Accessories,Jaipur,North,1430,4,10,5148.0,Net Banking,New
+ORD1273,2025-05-13,Laptop,Electronics,Hyderabad,South,43890,4,10,158004.0,Net Banking,New
+ORD1364,2025-05-16,Laptop,Electronics,Kozhikode,South,44680,2,5,84892.0,Cash,New
+ORD1467,2025-05-16,Tablet,Electronics,Delhi,North,17560,2,0,35120.0,Cash,New
+ORD1437,2025-05-16,Mouse,Accessories,Mumbai,West,610,1,0,610.0,Cash,New
+ORD1357,2025-05-17,Desk,Furniture,Chennai,South,12300,2,0,24600.0,UPI,Returning
+ORD1248,2025-05-18,Headphones,Accessories,Pune,West,2530,1,0,2530.0,Debit Card,Returning
+ORD1272,2025-05-18,Mouse,Accessories,Thiruvananthapuram,South,600,1,5,570.0,Cash,New
+ORD1218,2025-05-19,Mouse,Accessories,Lucknow,North,610,5,0,3050.0,Credit Card,Returning
+ORD1445,2025-05-19,Keyboard,Accessories,Thiruvananthapuram,South,1440,6,15,7344.0,Net Banking,New
+ORD1093,2025-05-20,Headphones,Accessories,Kolkata,East,2570,1,5,2441.5,Credit Card,Returning
+ORD1381,2025-05-21,Smartphone,Electronics,Hyderabad,South,21440,6,0,128640.0,Cash,Returning
+ORD1261,2025-05-21,Mouse,Accessories,Bengaluru,South,590,2,5,1121.0,UPI,New
+ORD1129,2025-05-22,Mouse,Accessories,Ahmedabad,West,620,3,20,1488.0,Net Banking,Returning
+ORD1274,2025-05-24,Tablet,Electronics,Jaipur,North,17710,3,10,47817.0,UPI,New
+ORD1421,2025-05-24,Office Chair,Furniture,Hyderabad,South,8910,1,10,8019.0,Net Banking,Returning
+ORD1166,2025-05-25,Monitor,Electronics,Thiruvananthapuram,South,12250,5,10,55125.0,Credit Card,Returning
+ORD1254,2025-05-25,Keyboard,Accessories,Kolkata,East,1560,4,5,5928.0,Net Banking,Returning
+ORD1194,2025-05-25,Webcam,Accessories,Jaipur,North,3140,4,5,11932.0,Credit Card,Returning
+ORD1456,2025-05-27,Mouse,Accessories,Kochi,South,580,5,15,2465.0,Debit Card,New
+ORD1347,2025-05-27,USB Drive,Accessories,Kolkata,East,700,1,0,700.0,Cash,Returning
+ORD1366,2025-05-28,Headphones,Accessories,Kochi,South,2450,4,15,8330.0,Net Banking,Returning
+ORD1188,2025-05-29,Mouse,Accessories,Delhi,North,630,1,0,630.0,UPI,Returning
+ORD1262,2025-05-30,Printer,Electronics,Bhubaneswar,East,9420,2,15,16014.0,UPI,New
+ORD1375,2025-05-30,Mouse,Accessories,Bhubaneswar,East,590,2,10,1062.0,Credit Card,Returning
+ORD1335,2025-05-30,Mouse,Accessories,Ahmedabad,West,590,4,0,2360.0,Debit Card,Returning
+ORD1388,2025-05-31,USB Drive,Accessories,Chennai,South,720,1,5,684.0,UPI,Returning
+ORD1219,2025-05-31,USB Drive,Accessories,Kolkata,East,720,1,0,720.0,Debit Card,Returning
+ORD1135,2025-06-01,Tablet,Electronics,Delhi,North,17520,4,0,70080.0,Credit Card,New
+ORD1084,2025-06-01,Mouse,Accessories,Ahmedabad,West,570,6,10,3078.0,Debit Card,Returning
+ORD1178,2025-06-03,USB Drive,Accessories,Kozhikode,South,700,1,10,630.0,Credit Card,Returning
+ORD1341,2025-06-05,Mouse,Accessories,Ahmedabad,West,610,2,10,1098.0,Debit Card,Returning
+ORD1187,2025-06-06,Monitor,Electronics,Thiruvananthapuram,South,12320,2,10,22176.0,Net Banking,Returning
+ORD1241,2025-06-07,Printer,Electronics,Ahmedabad,West,9220,2,10,16596.0,Debit Card,Returning
+ORD1424,2025-06-08,Laptop,Electronics,Jaipur,North,45670,1,20,36536.0,UPI,New
+ORD1492,2025-06-09,Tablet,Electronics,Pune,West,18360,1,10,16524.0,UPI,Returning
+ORD1229,2025-06-12,Tablet,Electronics,Kozhikode,South,17780,4,5,67564.0,Credit Card,New
+ORD1143,2025-06-13,USB Drive,Accessories,Hyderabad,South,720,3,0,2160.0,Debit Card,New
+ORD1419,2025-06-14,Mouse,Accessories,Bhubaneswar,East,600,1,5,570.0,Debit Card,New
+ORD1390,2025-06-14,Webcam,Accessories,Bhubaneswar,East,3310,3,0,9930.0,UPI,Returning
+ORD1303,2025-06-15,Smartphone,Electronics,Jaipur,North,22730,1,0,22730.0,Credit Card,Returning
+ORD1066,2025-06-15,Smartphone,Electronics,Mumbai,West,21660,1,5,20577.0,Net Banking,New
+ORD1353,2025-06-15,Smartphone,Electronics,Pune,West,21880,1,5,20786.0,Credit Card,Returning
+ORD1243,2025-06-16,Keyboard,Accessories,Hyderabad,South,1480,2,15,2516.0,UPI,New
+ORD1055,2025-06-17,Office Chair,Furniture,Thiruvananthapuram,South,8380,1,0,8380.0,Cash,New
+ORD1020,2025-06-18,Tablet,Electronics,Thiruvananthapuram,South,18470,3,5,52639.5,Cash,Returning
+ORD1454,2025-06-19,Mouse,Accessories,Bengaluru,South,590,2,15,1003.0,UPI,Returning
+ORD1268,2025-06-20,Mouse,Accessories,Mumbai,West,580,4,5,2204.0,UPI,Returning
+ORD1302,2025-06-20,Mouse,Accessories,Mumbai,West,600,3,5,1710.0,Debit Card,Returning
+ORD1468,2025-06-21,USB Drive,Accessories,Mumbai,West,720,5,10,3240.0,Cash,Returning
+ORD1197,2025-06-21,Tablet,Electronics,Jaipur,North,18450,2,5,35055.0,Debit Card,New
+ORD1212,2025-06-21,Smartphone,Electronics,Lucknow,North,20930,5,10,94185.0,UPI,Returning
+ORD1289,2025-06-22,Smartphone,Electronics,Thiruvananthapuram,South,20990,3,0,62970.0,Cash,Returning
+ORD1041,2025-06-23,Headphones,Accessories,Jaipur,North,2400,3,0,7200.0,Credit Card,New
+ORD1295,2025-06-24,Webcam,Accessories,Hyderabad,South,3120,1,20,2496.0,Credit Card,New
+ORD1299,2025-06-24,Printer,Electronics,Ahmedabad,West,9720,1,0,9720.0,UPI,New
+ORD1308,2025-06-25,Tablet,Electronics,Bengaluru,South,17120,1,0,17120.0,Cash,Returning
+ORD1008,2025-06-25,Printer,Electronics,Ahmedabad,West,9890,2,5,18791.0,Debit Card,Returning
+ORD1432,2025-06-25,Printer,Electronics,Kozhikode,South,9240,6,15,47124.0,Credit Card,New
+ORD1017,2025-06-26,Smartphone,Electronics,Mumbai,West,22960,2,15,39032.0,Credit Card,Returning
+ORD1418,2025-06-29,Printer,Electronics,Pune,West,9530,2,0,19060.0,Credit Card,New
+ORD1314,2025-06-30,Monitor,Electronics,Kolkata,East,12220,5,20,48880.0,Credit Card,Returning
+ORD1019,2025-06-30,Printer,Electronics,Kochi,South,9900,5,15,42075.0,Cash,Returning
+ORD1049,2025-06-30,Office Chair,Furniture,Jaipur,North,8550,1,10,7695.0,Cash,New
+ORD1237,2025-07-03,Headphones,Accessories,Kochi,South,2400,2,5,4560.0,UPI,Returning
+ORD1267,2025-07-04,Keyboard,Accessories,Kochi,South,1460,2,10,2628.0,Credit Card,Returning
+ORD1118,2025-07-05,Office Chair,Furniture,Delhi,North,8200,2,0,16400.0,UPI,New
+ORD1180,2025-07-07,Desk,Furniture,Kochi,South,11940,1,5,11343.0,Net Banking,New
+ORD1416,2025-07-08,Keyboard,Accessories,Lucknow,North,1430,5,10,6435.0,Debit Card,Returning
+ORD1083,2025-07-08,Printer,Electronics,Hyderabad,South,9120,1,15,7752.0,UPI,Returning
+ORD1220,2025-07-08,Monitor,Electronics,Pune,West,12230,1,20,9784.0,Net Banking,New
+ORD1186,2025-07-09,Office Chair,Furniture,Chennai,South,8260,1,0,8260.0,Cash,New
+ORD1300,2025-07-10,Tablet,Electronics,Kochi,South,18600,4,0,74400.0,Net Banking,New
+ORD1349,2025-07-10,Tablet,Electronics,Lucknow,North,17280,1,10,15552.0,UPI,New
+ORD1359,2025-07-11,Headphones,Accessories,Thiruvananthapuram,South,2500,4,10,9000.0,UPI,Returning
+ORD1165,2025-07-11,Smartphone,Electronics,Ahmedabad,West,22610,2,0,45220.0,Net Banking,New
+ORD1457,2025-07-12,USB Drive,Accessories,Hyderabad,South,720,2,10,1296.0,Cash,Returning
+ORD1491,2025-07-13,Office Chair,Furniture,Bengaluru,South,8080,2,0,16160.0,Credit Card,New
+ORD1420,2025-07-13,USB Drive,Accessories,Pune,West,730,1,0,730.0,Debit Card,New
+ORD1402,2025-07-13,USB Drive,Accessories,Bengaluru,South,690,1,10,621.0,Debit Card,New
+ORD1001,2025-07-13,Printer,Electronics,Kolkata,East,9460,1,0,9460.0,Debit Card,Returning
+ORD1169,2025-07-14,Keyboard,Accessories,Hyderabad,South,1570,1,15,1334.5,Net Banking,New
+ORD1053,2025-07-14,Printer,Electronics,Ahmedabad,West,9120,1,0,9120.0,UPI,New
+ORD1458,2025-07-14,Headphones,Accessories,Pune,West,2430,1,0,2430.0,Debit Card,Returning
+ORD1225,2025-07-14,Keyboard,Accessories,Mumbai,West,1530,1,0,1530.0,Debit Card,New
+ORD1422,2025-07-15,Laptop,Electronics,Hyderabad,South,47140,1,0,47140.0,Net Banking,Returning
+ORD1401,2025-07-15,Keyboard,Accessories,Kolkata,East,1500,6,0,9000.0,Debit Card,New
+ORD1136,2025-07-15,Laptop,Electronics,Kochi,South,44700,2,0,89400.0,Cash,Returning
+ORD1348,2025-07-17,Keyboard,Accessories,Jaipur,North,1500,3,10,4050.0,Net Banking,Returning
+ORD1077,2025-07-20,Keyboard,Accessories,Jaipur,North,1510,2,20,2416.0,Net Banking,Returning
+ORD1497,2025-07-21,Headphones,Accessories,Ahmedabad,West,2400,2,0,4800.0,UPI,Returning
+ORD1125,2025-07-21,Laptop,Electronics,Kolkata,East,46650,2,20,74640.0,Debit Card,Returning
+ORD1340,2025-07-21,USB Drive,Accessories,Mumbai,West,730,5,15,3102.5,Cash,Returning
+ORD1438,2025-07-22,Smartphone,Electronics,Jaipur,North,22160,1,0,22160.0,Debit Card,Returning
+ORD1164,2025-07-22,Laptop,Electronics,Ahmedabad,West,46110,4,15,156774.0,Net Banking,New
+ORD1065,2025-07-23,Tablet,Electronics,Lucknow,North,18120,2,5,34428.0,Credit Card,Returning
+ORD1475,2025-07-24,Keyboard,Accessories,Hyderabad,South,1530,1,10,1377.0,Debit Card,New
+ORD1172,2025-07-26,Smartphone,Electronics,Delhi,North,22600,2,10,40680.0,UPI,Returning
+ORD1044,2025-07-27,Keyboard,Accessories,Mumbai,West,1450,4,0,5800.0,Cash,Returning
+ORD1259,2025-07-28,Laptop,Electronics,Ahmedabad,West,44520,1,5,42294.0,UPI,New
+ORD1228,2025-07-28,Smartphone,Electronics,Hyderabad,South,21450,1,5,20377.5,Net Banking,Returning
+ORD1397,2025-07-29,Printer,Electronics,Delhi,North,9360,2,0,18720.0,Net Banking,Returning
+ORD1131,2025-07-29,Mouse,Accessories,Mumbai,West,590,5,10,2655.0,Net Banking,New
+ORD1265,2025-07-30,USB Drive,Accessories,Bengaluru,South,730,1,0,730.0,Credit Card,Returning
+ORD1127,2025-07-30,Monitor,Electronics,Kolkata,East,11970,1,5,11371.5,Debit Card,Returning
+ORD1260,2025-08-01,Tablet,Electronics,Kolkata,East,17870,4,5,67906.0,Cash,Returning
+ORD1128,2025-08-02,Mouse,Accessories,Delhi,North,620,2,0,1240.0,Debit Card,New
+ORD1358,2025-08-02,Printer,Electronics,Thiruvananthapuram,South,9660,1,5,9177.0,UPI,Returning
+ORD1291,2025-08-02,Webcam,Accessories,Bengaluru,South,3210,1,5,3049.5,Credit Card,Returning
+ORD1333,2025-08-03,Office Chair,Furniture,Mumbai,West,8520,4,10,30672.0,Net Banking,Returning
+ORD1046,2025-08-04,Printer,Electronics,Kozhikode,South,9050,3,0,27150.0,Debit Card,Returning
+ORD1108,2025-08-05,Keyboard,Accessories,Bhubaneswar,East,1460,2,10,2628.0,Debit Card,New
+ORD1144,2025-08-06,Smartphone,Electronics,Kolkata,East,21920,1,0,21920.0,Debit Card,Returning
+ORD1154,2025-08-06,Smartphone,Electronics,Bhubaneswar,East,22630,2,15,38471.0,Debit Card,New
+ORD1005,2025-08-07,Mouse,Accessories,Thiruvananthapuram,South,600,1,15,510.0,Net Banking,Returning
+ORD1264,2025-08-08,Mouse,Accessories,Kolkata,East,580,2,15,986.0,Cash,Returning
+ORD1080,2025-08-08,Printer,Electronics,Kolkata,East,9470,2,10,17046.0,Cash,New
+ORD1025,2025-08-09,Printer,Electronics,Kolkata,East,9210,6,0,55260.0,UPI,Returning
+ORD1068,2025-08-09,Keyboard,Accessories,Delhi,North,1460,3,15,3723.0,Credit Card,Returning
+ORD1373,2025-08-09,Monitor,Electronics,Pune,West,12000,2,5,22800.0,Net Banking,Returning
+ORD1452,2025-08-10,Webcam,Accessories,Kochi,South,3060,3,0,9180.0,Net Banking,New
+ORD1162,2025-08-11,USB Drive,Accessories,Pune,West,690,1,15,586.5,Debit Card,New
+ORD1258,2025-08-11,Mouse,Accessories,Ahmedabad,West,590,1,0,590.0,Cash,Returning
+ORD1329,2025-08-13,Tablet,Electronics,Jaipur,North,17450,1,5,16577.5,Cash,Returning
+ORD1346,2025-08-14,Printer,Electronics,Hyderabad,South,9300,5,10,41850.0,Debit Card,New
+ORD1054,2025-08-14,Office Chair,Furniture,Hyderabad,South,8810,1,5,8369.5,Debit Card,New
+ORD1385,2025-08-14,Monitor,Electronics,Mumbai,West,12470,2,0,24940.0,Net Banking,Returning
+ORD1161,2025-08-15,Mouse,Accessories,Delhi,North,580,1,10,522.0,Credit Card,Returning
+ORD1138,2025-08-15,Headphones,Accessories,Mumbai,West,2620,2,0,5240.0,Credit Card,New
+ORD1040,2025-08-15,Office Chair,Furniture,Kolkata,East,8390,2,0,16780.0,Debit Card,New
+ORD1482,2025-08-16,Mouse,Accessories,Kochi,South,580,3,0,1740.0,Net Banking,New
+ORD1255,2025-08-17,Keyboard,Accessories,Jaipur,North,1470,3,15,3748.5,Debit Card,Returning
+ORD1253,2025-08-18,Headphones,Accessories,Thiruvananthapuram,South,2510,2,5,4769.0,UPI,Returning
+ORD1485,2025-08-21,Laptop,Electronics,Mumbai,West,45030,1,15,38275.5,Net Banking,Returning
+ORD1085,2025-08-21,Laptop,Electronics,Kozhikode,South,44680,2,5,84892.0,Credit Card,Returning
+ORD1494,2025-08-22,Keyboard,Accessories,Chennai,South,1470,1,15,1249.5,UPI,Returning
+ORD1215,2025-08-24,Office Chair,Furniture,Thiruvananthapuram,South,8700,1,0,8700.0,Net Banking,Returning
+ORD1217,2025-08-24,Mouse,Accessories,Ahmedabad,West,590,3,0,1770.0,Credit Card,Returning
+ORD1387,2025-08-26,Office Chair,Furniture,Ahmedabad,West,8680,2,10,15624.0,Cash,Returning
+ORD1312,2025-08-27,Headphones,Accessories,Chennai,South,2570,2,10,4626.0,UPI,Returning
+ORD1223,2025-08-27,Office Chair,Furniture,Hyderabad,South,8790,2,5,16701.0,Cash,Returning
+ORD1193,2025-08-28,Mouse,Accessories,Kozhikode,South,620,2,15,1054.0,Credit Card,Returning
+ORD1097,2025-08-29,Monitor,Electronics,Kolkata,East,11590,1,0,11590.0,Credit Card,New
+ORD1481,2025-08-29,Headphones,Accessories,Kozhikode,South,2620,6,0,15720.0,UPI,Returning
+ORD1459,2025-08-30,Printer,Electronics,Bengaluru,South,9260,2,15,15742.0,Credit Card,Returning
+ORD1148,2025-08-31,Smartphone,Electronics,Lucknow,North,21360,3,15,54468.0,UPI,Returning
+ORD1113,2025-09-02,Keyboard,Accessories,Kozhikode,South,1500,4,10,5400.0,Debit Card,New
+ORD1313,2025-09-03,Keyboard,Accessories,Lucknow,North,1460,3,10,3942.0,Net Banking,New
+ORD1168,2025-09-05,Printer,Electronics,Mumbai,West,9800,4,5,37240.0,Net Banking,Returning
+ORD1203,2025-09-06,Smartphone,Electronics,Hyderabad,South,20920,4,0,83680.0,Debit Card,Returning
+ORD1473,2025-09-06,Mouse,Accessories,Pune,West,580,1,5,551.0,Credit Card,Returning
+ORD1010,2025-09-07,Headphones,Accessories,Ahmedabad,West,2540,3,10,6858.0,UPI,New
+ORD1280,2025-09-07,Webcam,Accessories,Bhubaneswar,East,3290,4,0,13160.0,Cash,Returning
+ORD1196,2025-09-07,Mouse,Accessories,Delhi,North,600,2,5,1140.0,Credit Card,Returning
+ORD1047,2025-09-08,Monitor,Electronics,Bengaluru,South,11710,2,5,22249.0,Credit Card,Returning
+ORD1114,2025-09-10,Smartphone,Electronics,Chennai,South,21190,3,0,63570.0,Debit Card,Returning
+ORD1233,2025-09-13,USB Drive,Accessories,Hyderabad,South,670,6,5,3819.0,Cash,New
+ORD1095,2025-09-14,Keyboard,Accessories,Chennai,South,1480,2,5,2812.0,UPI,New
+ORD1039,2025-09-15,Keyboard,Accessories,Pune,West,1460,3,10,3942.0,Credit Card,Returning
+ORD1100,2025-09-16,USB Drive,Accessories,Pune,West,700,5,10,3150.0,UPI,New
+ORD1394,2025-09-17,Office Chair,Furniture,Lucknow,North,8210,6,10,44334.0,Net Banking,Returning
+ORD1022,2025-09-17,Monitor,Electronics,Thiruvananthapuram,South,11660,2,15,19822.0,Credit Card,Returning
+ORD1175,2025-09-19,Mouse,Accessories,Kochi,South,580,1,15,493.0,Net Banking,Returning
+ORD1403,2025-09-20,Printer,Electronics,Chennai,South,9070,1,15,7709.5,Credit Card,New
+ORD1250,2025-09-20,Headphones,Accessories,Hyderabad,South,2440,1,0,2440.0,Credit Card,New
+ORD1141,2025-09-21,Headphones,Accessories,Bhubaneswar,East,2590,2,10,4662.0,Net Banking,Returning
+ORD1170,2025-09-22,USB Drive,Accessories,Bhubaneswar,East,680,1,0,680.0,Cash,New
+ORD1098,2025-09-22,Laptop,Electronics,Lucknow,North,46960,2,20,75136.0,Cash,New
+ORD1379,2025-09-23,Monitor,Electronics,Ahmedabad,West,11870,2,15,20179.0,Debit Card,Returning
+ORD1285,2025-09-23,Smartphone,Electronics,Mumbai,West,22330,4,5,84854.0,UPI,New
+ORD1224,2025-09-24,USB Drive,Accessories,Jaipur,North,730,1,5,693.5,Cash,New
+ORD1073,2025-09-25,Webcam,Accessories,Lucknow,North,3320,1,5,3154.0,Cash,New
+ORD1214,2025-09-25,Printer,Electronics,Bhubaneswar,East,9610,2,5,18259.0,UPI,Returning
+ORD1091,2025-09-26,Mouse,Accessories,Ahmedabad,West,630,1,0,630.0,Net Banking,Returning
+ORD1360,2025-09-26,Tablet,Electronics,Mumbai,West,18650,1,15,15852.5,Credit Card,Returning
+ORD1102,2025-09-27,Office Chair,Furniture,Pune,West,8270,1,5,7856.5,Cash,Returning
+ORD1361,2025-09-28,USB Drive,Accessories,Thiruvananthapuram,South,730,4,0,2920.0,Debit Card,Returning
+ORD1466,2025-09-28,Office Chair,Furniture,Thiruvananthapuram,South,8470,5,0,42350.0,Cash,New
+ORD1222,2025-09-28,Headphones,Accessories,Ahmedabad,West,2450,3,5,6982.5,UPI,Returning
+ORD1242,2025-09-29,Printer,Electronics,Lucknow,North,9360,1,5,8892.0,UPI,Returning
+ORD1013,2025-09-29,Tablet,Electronics,Bengaluru,South,18310,1,15,15563.5,Net Banking,Returning
+ORD1345,2025-09-29,Printer,Electronics,Kozhikode,South,9300,1,5,8835.0,Credit Card,Returning
+ORD1399,2025-09-30,Headphones,Accessories,Kochi,South,2560,1,20,2048.0,Cash,Returning
+ORD1167,2025-10-02,Printer,Electronics,Kochi,South,9480,2,5,18012.0,UPI,New
+ORD1484,2025-10-02,Keyboard,Accessories,Thiruvananthapuram,South,1430,3,15,3646.5,Net Banking,New
+ORD1290,2025-10-03,Mouse,Accessories,Delhi,North,600,3,5,1710.0,Net Banking,Returning
+ORD1495,2025-10-03,Printer,Electronics,Mumbai,West,9160,3,15,23358.0,Cash,New
+ORD1174,2025-10-04,USB Drive,Accessories,Kozhikode,South,680,2,10,1224.0,Debit Card,New
+ORD1368,2025-10-05,Office Chair,Furniture,Pune,West,8710,4,5,33098.0,Cash,Returning
+ORD1171,2025-10-06,Keyboard,Accessories,Delhi,North,1570,1,0,1570.0,UPI,Returning
+ORD1322,2025-10-07,Headphones,Accessories,Bengaluru,South,2390,2,5,4541.0,Debit Card,Returning
+ORD1275,2025-10-08,Office Chair,Furniture,Lucknow,North,8710,5,15,37017.5,Debit Card,New
+ORD1370,2025-10-09,Webcam,Accessories,Delhi,North,3170,2,0,6340.0,Credit Card,Returning
+ORD1191,2025-10-09,USB Drive,Accessories,Mumbai,West,680,6,0,4080.0,Credit Card,New
+ORD1325,2025-10-10,Webcam,Accessories,Bhubaneswar,East,3210,1,15,2728.5,Debit Card,New
+ORD1058,2025-10-10,Smartphone,Electronics,Lucknow,North,22060,4,20,70592.0,Cash,New
+ORD1414,2025-10-11,Webcam,Accessories,Kolkata,East,3170,2,5,6023.0,Debit Card,New
+ORD1111,2025-10-11,Headphones,Accessories,Delhi,North,2590,2,10,4662.0,Credit Card,Returning
+ORD1231,2025-10-12,Mouse,Accessories,Kolkata,East,630,3,0,1890.0,Cash,Returning
+ORD1226,2025-10-13,USB Drive,Accessories,Hyderabad,South,690,2,5,1311.0,Credit Card,New
+ORD1480,2025-10-17,Headphones,Accessories,Mumbai,West,2390,1,15,2031.5,UPI,New
+ORD1486,2025-10-17,Headphones,Accessories,Bhubaneswar,East,2390,1,0,2390.0,Credit Card,Returning
+ORD1117,2025-10-17,Desk,Furniture,Hyderabad,South,12310,4,10,44316.0,Cash,New
+ORD1184,2025-10-18,Keyboard,Accessories,Pune,West,1440,3,5,4104.0,Debit Card,Returning
+ORD1236,2025-10-19,Printer,Electronics,Chennai,South,9070,1,15,7709.5,Cash,New
+ORD1078,2025-10-19,Office Chair,Furniture,Kozhikode,South,8430,1,0,8430.0,Net Banking,Returning
+ORD1249,2025-10-21,Monitor,Electronics,Chennai,South,11450,1,0,11450.0,Net Banking,New
+ORD1074,2025-10-24,Keyboard,Accessories,Ahmedabad,West,1540,1,5,1463.0,Debit Card,Returning
+ORD1035,2025-10-26,Headphones,Accessories,Kochi,South,2510,1,0,2510.0,Debit Card,New
+ORD1464,2025-10-26,Keyboard,Accessories,Kochi,South,1470,3,0,4410.0,Net Banking,Returning
+ORD1465,2025-10-26,Smartphone,Electronics,Kolkata,East,22920,2,15,38964.0,UPI,Returning
+ORD1343,2025-10-26,Printer,Electronics,Thiruvananthapuram,South,9510,2,5,18069.0,Debit Card,New
+ORD1087,2025-10-28,Desk,Furniture,Kolkata,East,12480,1,0,12480.0,Credit Card,Returning
+ORD1103,2025-10-29,Keyboard,Accessories,Bhubaneswar,East,1540,1,5,1463.0,Debit Card,New
+ORD1423,2025-10-29,Laptop,Electronics,Delhi,North,44480,2,15,75616.0,Credit Card,Returning
+ORD1487,2025-10-29,Headphones,Accessories,Kozhikode,South,2410,4,0,9640.0,Credit Card,New
+ORD1471,2025-10-30,Headphones,Accessories,Bhubaneswar,East,2410,2,10,4338.0,Cash,New
+ORD1433,2025-11-01,Office Chair,Furniture,Kozhikode,South,8430,1,5,8008.5,Debit Card,Returning
+ORD1365,2025-11-01,Office Chair,Furniture,Ahmedabad,West,8240,4,10,29664.0,Cash,Returning
+ORD1150,2025-11-02,Laptop,Electronics,Kolkata,East,46170,2,0,92340.0,Cash,Returning
+ORD1461,2025-11-03,Smartphone,Electronics,Kolkata,East,23020,1,15,19567.0,Debit Card,Returning
+ORD1159,2025-11-03,Desk,Furniture,Mumbai,West,12580,2,15,21386.0,Net Banking,Returning
+ORD1469,2025-11-03,Mouse,Accessories,Lucknow,North,610,1,0,610.0,UPI,New
+ORD1384,2025-11-05,Headphones,Accessories,Bhubaneswar,East,2560,1,10,2304.0,Credit Card,New
+ORD1344,2025-11-05,Tablet,Electronics,Delhi,North,17780,2,20,28448.0,Credit Card,New
+ORD1099,2025-11-05,Mouse,Accessories,Kochi,South,580,1,0,580.0,UPI,Returning
+ORD1157,2025-11-06,Keyboard,Accessories,Thiruvananthapuram,South,1520,1,5,1444.0,UPI,New
+ORD1363,2025-11-06,Mouse,Accessories,Chennai,South,570,1,5,541.5,Cash,Returning
+ORD1048,2025-11-07,Keyboard,Accessories,Delhi,North,1480,2,0,2960.0,Net Banking,Returning
+ORD1396,2025-11-07,Headphones,Accessories,Delhi,North,2410,1,0,2410.0,Net Banking,New
+ORD1356,2025-11-07,Smartphone,Electronics,Pune,West,22990,5,5,109202.5,UPI,Returning
+ORD1052,2025-11-08,Laptop,Electronics,Mumbai,West,45390,1,0,45390.0,Cash,Returning
+ORD1060,2025-11-09,Mouse,Accessories,Chennai,South,630,1,5,598.5,Debit Card,Returning
+ORD1206,2025-11-10,Keyboard,Accessories,Bhubaneswar,East,1460,1,0,1460.0,Credit Card,New
+ORD1089,2025-11-11,Mouse,Accessories,Jaipur,North,620,2,10,1116.0,Net Banking,Returning
+ORD1235,2025-11-11,USB Drive,Accessories,Delhi,North,690,4,5,2622.0,UPI,Returning
+ORD1234,2025-11-12,Tablet,Electronics,Lucknow,North,18880,1,0,18880.0,Debit Card,Returning
+ORD1009,2025-11-12,Mouse,Accessories,Lucknow,North,590,1,5,560.5,Credit Card,New
+ORD1021,2025-11-12,Desk,Furniture,Kochi,South,12170,1,0,12170.0,Credit Card,Returning
+ORD1158,2025-11-15,Office Chair,Furniture,Kolkata,East,8820,2,0,17640.0,Cash,Returning
+ORD1443,2025-11-16,Desk,Furniture,Hyderabad,South,12350,2,15,20995.0,UPI,Returning
+ORD1398,2025-11-16,Keyboard,Accessories,Jaipur,North,1570,2,5,2983.0,Net Banking,Returning
+ORD1324,2025-11-16,Smartphone,Electronics,Bhubaneswar,East,22080,2,10,39744.0,Net Banking,New
+ORD1216,2025-11-17,Desk,Furniture,Thiruvananthapuram,South,12010,2,5,22819.0,Net Banking,Returning
+ORD1393,2025-11-17,Smartphone,Electronics,Hyderabad,South,22980,1,5,21831.0,UPI,Returning
+ORD1134,2025-11-18,Monitor,Electronics,Lucknow,North,12500,1,0,12500.0,UPI,Returning
+ORD1213,2025-11-18,Mouse,Accessories,Pune,West,630,4,10,2268.0,Net Banking,Returning
+ORD1292,2025-11-18,Laptop,Electronics,Bhubaneswar,East,43100,6,5,245670.0,Debit Card,New
+ORD1315,2025-11-19,Monitor,Electronics,Bhubaneswar,East,11980,2,0,23960.0,Credit Card,Returning
+ORD1252,2025-11-20,Webcam,Accessories,Mumbai,West,3280,1,20,2624.0,UPI,Returning
+ORD1412,2025-11-21,Office Chair,Furniture,Ahmedabad,West,8440,2,15,14348.0,Net Banking,New
+ORD1192,2025-11-21,Keyboard,Accessories,Bengaluru,South,1570,2,20,2512.0,Credit Card,Returning
+ORD1106,2025-11-21,Office Chair,Furniture,Kozhikode,South,8520,2,5,16188.0,UPI,Returning
+ORD1378,2025-11-24,Headphones,Accessories,Lucknow,North,2470,1,15,2099.5,UPI,Returning
+ORD1057,2025-11-24,Headphones,Accessories,Pune,West,2530,1,0,2530.0,UPI,Returning
+ORD1132,2025-11-24,USB Drive,Accessories,Jaipur,North,670,1,15,569.5,Credit Card,Returning
+ORD1326,2025-11-26,Office Chair,Furniture,Kozhikode,South,8260,2,10,14868.0,Net Banking,Returning
+ORD1232,2025-11-26,Headphones,Accessories,Lucknow,North,2570,1,10,2313.0,Net Banking,Returning
+ORD1069,2025-11-28,Laptop,Electronics,Chennai,South,45760,2,0,91520.0,Net Banking,Returning
+ORD1007,2025-11-30,Desk,Furniture,Kolkata,East,12290,1,5,11675.5,Cash,Returning
+ORD1208,2025-11-30,Office Chair,Furniture,Lucknow,North,8760,3,10,23652.0,Net Banking,New
+ORD1451,2025-12-01,Laptop,Electronics,Chennai,South,43950,1,15,37357.5,UPI,New
+ORD1448,2025-12-01,Tablet,Electronics,Hyderabad,South,18360,3,0,55080.0,Credit Card,Returning
+ORD1205,2025-12-02,Laptop,Electronics,Jaipur,North,47040,2,5,89376.0,Debit Card,Returning
+ORD1030,2025-12-02,Office Chair,Furniture,Chennai,South,8160,2,10,14688.0,Cash,Returning
+ORD1064,2025-12-02,Desk,Furniture,Jaipur,North,12520,5,5,59470.0,Debit Card,New
+ORD1472,2025-12-03,Headphones,Accessories,Jaipur,North,2460,1,5,2337.0,Credit Card,Returning
+ORD1123,2025-12-04,Laptop,Electronics,Bengaluru,South,43340,1,5,41173.0,Net Banking,New
+ORD1490,2025-12-04,Smartphone,Electronics,Ahmedabad,West,22920,5,10,103140.0,Cash,Returning
+ORD1179,2025-12-04,Webcam,Accessories,Bengaluru,South,3080,2,10,5544.0,Net Banking,Returning
+ORD1016,2025-12-06,Keyboard,Accessories,Kolkata,East,1490,1,15,1266.5,Credit Card,Returning
+ORD1251,2025-12-06,Office Chair,Furniture,Bengaluru,South,8360,2,5,15884.0,Credit Card,New
+ORD1033,2025-12-07,Monitor,Electronics,Lucknow,North,11790,2,10,21222.0,Net Banking,Returning
+ORD1477,2025-12-07,Headphones,Accessories,Pune,West,2390,6,15,12189.0,Debit Card,Returning
+ORD1266,2025-12-08,Mouse,Accessories,Kochi,South,610,1,15,518.5,Debit Card,New
+ORD1189,2025-12-09,Desk,Furniture,Ahmedabad,West,12170,1,5,11561.5,Credit Card,New
+ORD1374,2025-12-10,Keyboard,Accessories,Mumbai,West,1550,1,15,1317.5,Cash,New
+ORD1337,2025-12-10,Mouse,Accessories,Delhi,North,580,1,0,580.0,Credit Card,New
+ORD1410,2025-12-10,USB Drive,Accessories,Bengaluru,South,700,2,0,1400.0,UPI,New
+ORD1181,2025-12-11,Webcam,Accessories,Delhi,North,3180,1,10,2862.0,Net Banking,Returning
+ORD1227,2025-12-13,Laptop,Electronics,Thiruvananthapuram,South,45510,1,5,43234.5,Credit Card,New
+ORD1332,2025-12-14,Mouse,Accessories,Lucknow,North,590,5,0,2950.0,UPI,Returning
+ORD1430,2025-12-14,Printer,Electronics,Kolkata,East,9560,1,15,8126.0,Net Banking,Returning
+ORD1434,2025-12-14,Webcam,Accessories,Ahmedabad,West,3090,4,10,11124.0,Net Banking,New
+ORD1284,2025-12-15,Keyboard,Accessories,Kolkata,East,1430,4,10,5148.0,Net Banking,New
+ORD1310,2025-12-17,Mouse,Accessories,Kolkata,East,590,3,0,1770.0,UPI,Returning
+ORD1439,2025-12-17,Desk,Furniture,Chennai,South,11550,3,15,29452.5,Cash,Returning
+ORD1200,2025-12-17,Keyboard,Accessories,Delhi,North,1470,3,0,4410.0,Credit Card,New
+ORD1067,2025-12-20,Smartphone,Electronics,Bhubaneswar,East,22490,1,5,21365.5,Cash,Returning
+ORD1455,2025-12-21,Mouse,Accessories,Delhi,North,610,2,20,976.0,UPI,Returning
+ORD1297,2025-12-23,USB Drive,Accessories,Bengaluru,South,670,4,5,2546.0,UPI,Returning
+ORD1149,2025-12-23,Headphones,Accessories,Jaipur,North,2430,4,0,9720.0,Cash,New
+ORD1246,2025-12-24,Webcam,Accessories,Hyderabad,South,3230,5,10,14535.0,UPI,Returning
+ORD1330,2025-12-25,Keyboard,Accessories,Chennai,South,1440,1,5,1368.0,Cash,Returning
+ORD1176,2025-12-25,Laptop,Electronics,Chennai,South,43100,4,10,155160.0,Credit Card,New
+ORD1207,2025-12-25,Mouse,Accessories,Ahmedabad,West,570,3,5,1624.5,Debit Card,Returning
+ORD1070,2025-12-26,Headphones,Accessories,Kochi,South,2520,5,0,12600.0,Cash,New
+ORD1328,2025-12-26,Smartphone,Electronics,Thiruvananthapuram,South,22040,3,5,62814.0,Debit Card,New
+ORD1462,2025-12-27,Mouse,Accessories,Chennai,South,590,4,10,2124.0,Net Banking,Returning
+ORD1247,2025-12-27,Tablet,Electronics,Bhubaneswar,East,17710,6,0,106260.0,UPI,Returning
+ORD1120,2025-12-28,Tablet,Electronics,Pune,West,18450,3,15,47047.5,UPI,Returning
+ORD1126,2025-12-29,Headphones,Accessories,Kolkata,East,2570,4,5,9766.0,Net Banking,New
+ORD1498,2025-12-29,Tablet,Electronics,Lucknow,North,17740,1,5,16853.0,UPI,Returning
+ORD1059,2025-12-30,Mouse,Accessories,Mumbai,West,590,2,15,1003.0,UPI,Returning
